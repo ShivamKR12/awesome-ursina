@@ -106,7 +106,7 @@ A curated list of awesome projects, tools, and resources for the Ursina game eng
 
 - [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/ShivamKR12/ursina-touch-controls) **Ursina Touch Controls** - A touch-friendly control overlay for mobile games built with Ursina.
 
-- [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/ShivamKR12/UrsinaForMobile) **UrsinaForMobile (Fork)** - A fork of Ursina mobile compatibility tools, with custom tweaks.
+- [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/ShivamKR12/UrsinaForMobileDocumentation) **UrsinaForMobile Documentation** - A complete guide to packaging Ursina (Panda3D) games as Android APKs.
 
 - [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/mandaw2014/PlayerController) **PlayerController** - A versatile first- and third-person character controller built in Ursina.
 
@@ -128,13 +128,11 @@ A curated list of awesome projects, tools, and resources for the Ursina game eng
 
 ## 📚 **Tutorials & Resources**
 
-- [![Guide](https://img.shields.io/badge/Guide-0078D4?logo=microsoftedge&logoColor=white)](https://www.ursinaengine.org/cheat_sheet.html) **Ursina Beginner's Guide** - A step-by-step introduction to Ursina.
+- [![Guide](https://img.shields.io/badge/Guide-0078D4?logo=microsoftedge&logoColor=white)](https://www.ursinaengine.org/documentation.html) **Ursina Documentation** - The official step-by-step documentation for Ursina.
 
 - [![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=5w3nJQBT09s) **3D in Python! Getting Started with Ursina Engine** - A YouTube series teaching the basics of Ursina.
 
-- [![Tutorial](https://img.shields.io/badge/Tutorial-34A853?logo=googlechrome&logoColor=white)](https://www.ursinaengine.org/voxel_tutorial.html) **Voxel Game Development in Ursina** - Learn to build a simple voxel engine with Ursina.
-
-- [![Tutorial](https://img.shields.io/badge/Tutorial-34A853?logo=googlechrome&logoColor=white)](https://www.ursinaengine.org/shader_programming.html) **Advanced Shaders in Ursina** - Create custom shaders and visual effects.
+- [![Tutorial](https://img.shields.io/badge/Tutorial-34A853?logo=googlechrome&logoColor=white)](https://github.com/pokepetter/ursina/blob/master/samples/minecraft_clone.py) **Minecraft Clone Sample** - Official Ursina sample demonstrating a voxel world with block placement and removal.
 
 - [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/RedHenDev/ursina_tutorials) **ursina_tutorials** - Collection of tutorials for the Ursina Engine.
 
@@ -228,8 +226,6 @@ A curated list of awesome projects, tools, and resources for the Ursina game eng
 - [![Docs](https://img.shields.io/badge/Docs-4285F4?logo=readthedocs&logoColor=white)](https://www.ursinaengine.org/documentation.html) **Ursina Documentation** - Comprehensive documentation for the Ursina engine.
 
 - [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/Kxffie/ursinawebsite) **ursinawebsite** - A customizable static site template for showcasing Ursina projects and documentation.
-
-- [![Website](https://img.shields.io/badge/Demo-000000?logo=vercel&logoColor=white)](https://ursinawebsite.vercel.app/) **Ursina Website Demo (Vercel)** - A live preview of the `ursinawebsite` project hosted on Vercel.
 
 - [![Website](https://img.shields.io/badge/Demo-000000?logo=GoogleChrome&logoColor=white)](https://kxffie.github.io/ursinawebsite/) **Ursina Website Demo (GitHub Pages)** - Another hosted version of the `ursinawebsite` on GitHub Pages.
 
